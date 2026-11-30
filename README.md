@@ -174,7 +174,7 @@ Open that URL in your web browser to use the application.
 
 The application provides a Streamlit-based interface for entering house details and viewing the predicted price.
 
-> Add a screenshot of your running application here to make the GitHub repository more attractive.
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 142049" src="https://github.com/user-attachments/assets/be3a21ec-196c-44ea-a249-9535bf6b529a" />
 
 Example:
 
